@@ -1,0 +1,66 @@
+﻿profissional_id;nome_profissional;especialidade;tipo_contrato
+1;Renato Campos;Dermatologia;CLT
+2;Renato Dias;Cardiologia;PJ
+3;Paula Pinto;Pediatria;CLT
+4;Aline Dias;Fisioterapia;CLT
+5;Wesley Freitas;Fisioterapia;CLT
+6;Fernanda Moura;Clínica Geral;CLT
+7;Eduardo Ferreira;Endocrinologia;PJ
+8;Jéssica Nogueira;Nutrição;CLT
+9;Nicolas Moura;Clínica Geral;CLT
+10;Yuri Farias;Endocrinologia;CLT
+11;Tainá Moura;Nutrição;PJ
+12;Leandro Ferreira;Clínica Geral;CLT
+13;Leandro Pinto;Fisioterapia;PJ
+14;Tainá Cardoso;Ortopedia;CLT
+15;Zuleica Teixeira;Ortopedia;CLT
+16;Guilherme Farias;Cardiologia;CLT
+17;Ubirajara Farias;Nutrição;CLT
+18;Caio Campos;Neurologia;CLT
+19;Zuleica Teixeira;Pediatria;PJ
+20;Igor Freitas;Ginecologia;PJ
+21;Eduardo Azevedo;Ginecologia;CLT
+22;Wesley Campos;Dermatologia;CLT
+23;Vitor Dias;Neurologia;PJ
+24;Aline Cardoso;Clínica Geral;PJ
+25;Débora Farias;Fisioterapia;PJ
+26;Nicolas Pinto;Clínica Geral;CLT
+27;Wesley Dias;Clínica Geral;CLT
+28;Jéssica Teixeira;Fisioterapia;CLT
+29;Simone Freitas;Ortopedia;CLT
+30;Yuri Nogueira;Ortopedia;PJ
+31;Vitor Ferreira;Fisioterapia;CLT
+32;Karen Machado;Dermatologia;CLT
+33;Bruno Machado;Clínica Geral;CLT
+34;Paula Freitas;Fisioterapia;CLT
+35;Nicolas Farias;Clínica Geral;CLT
+36;Ubirajara Farias;Endocrinologia;CLT
+37;Aline Dias;Ginecologia;CLT
+38;Leandro Cardoso;Nutrição;CLT
+39;Aline Nogueira;Nutrição;PJ
+40;Fernanda Azevedo;Ginecologia;CLT
+41;Débora Mendes;Neurologia;PJ
+42;Karen Farias;Clínica Geral;CLT
+43;Renato Dias;Ortopedia;PJ
+44;Jéssica Dias;Dermatologia;CLT
+45;Leandro Mendes;Clínica Geral;CLT
+46;Caio Campos;Dermatologia;PJ
+47;Simone Moura;Clínica Geral;PJ
+48;Simone Teixeira;Fisioterapia;CLT
+49;Débora Freitas;Endocrinologia;CLT
+50;Bruno Campos;Ortopedia;PJ
+51;Débora Ferreira;Ortopedia;CLT
+52;Vitor Cardoso;Ortopedia;PJ
+53;Débora Freitas;Fisioterapia;PJ
+54;Aline Azevedo;Neurologia;PJ
+55;Guilherme Nogueira;Cardiologia;CLT
+56;Tainá Nogueira;Fisioterapia;PJ
+57;Igor Moura;Clínica Geral;CLT
+58;Vitor Freitas;Dermatologia;CLT
+59;Leandro Freitas;Ortopedia;CLT
+60;Zuleica Mendes;Cardiologia;CLT
+61;Caio Teixeira;Ginecologia;CLT
+62;Paula Ferreira;Clínica Geral;CLT
+63;Yuri Ferreira;Clínica Geral;CLT
+64;Nicolas Pinto;Clínica Geral;CLT
+65;Ubirajara Machado;Fisioterapia;PJ

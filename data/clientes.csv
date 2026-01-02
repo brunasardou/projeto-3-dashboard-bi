@@ -1,0 +1,1201 @@
+﻿cliente_id;nome_cliente;sexo;idade;cidade;estado
+1;Daniel Silva;M;36;Niterói;RJ
+2;Pedro Santos;M;42;Rio de Janeiro;RJ
+3;Ana Santos;F;37;São Paulo;SP
+4;Gabriela Martins;F;52;Fortaleza;CE
+5;Vanessa Ribeiro;F;36;Recife;PE
+6;Larissa Ribeiro;F;28;Brasília;DF
+7;Mariana Costa;F;40;Curitiba;PR
+8;Marcos Ribeiro;F;38;Florianópolis;SC
+9;Patrícia Oliveira;M;44;Santos;SP
+10;Yasmin Fernandes;F;40;Niterói;RJ
+11;Carla Souza;F;41;Santos;SP
+12;Henrique Oliveira;M;16;Florianópolis;SC
+13;Patrícia Fernandes;F;30;Porto Alegre;RS
+14;Beatriz Santos;F;41;Porto Alegre;RS
+15;Lucas Gomes;F;26;Fortaleza;CE
+16;Camila Gomes;M;38;Vitória;ES
+17;Mariana Souza;F;45;Florianópolis;SC
+18;Isabela Santos;F;16;Brasília;DF
+19;Vanessa Costa;F;29;Vitória;ES
+20;Camila Araújo;F;26;Vitória;ES
+21;Eduarda Gomes;M;35;Porto Alegre;RS
+22;Natália Fernandes;F;23;Campinas;SP
+23;Sofia Barbosa;F;36;Belo Horizonte;MG
+24;Camila Lima;M;16;Belo Horizonte;MG
+25;Carla Rocha;M;24;Campinas;SP
+26;Thiago Silva;F;28;Porto Alegre;RS
+27;Juliana Ribeiro;M;45;Niterói;RJ
+28;Ana Ribeiro;F;44;Recife;PE
+29;Matheus Oliveira;M;43;Fortaleza;CE
+30;Eduarda Fernandes;F;24;Curitiba;PR
+31;Mariana Silva;M;30;Fortaleza;CE
+32;Juliana Almeida;F;36;Salvador;BA
+33;Henrique Santos;F;33;São Paulo;SP
+34;Thiago Pereira;F;16;Goiânia;GO
+35;Rafael Lima;M;19;Niterói;RJ
+36;Matheus Carvalho;M;33;Curitiba;PR
+37;Pedro Fernandes;M;46;Brasília;DF
+38;Henrique Santos;M;28;Curitiba;PR
+39;Vanessa Gomes;F;54;São Paulo;SP
+40;Henrique Santos;F;36;São Paulo;SP
+41;Larissa Santos;F;33;Florianópolis;SC
+42;Eduarda Barbosa;F;49;Fortaleza;CE
+43;Rafael Martins;F;50;Goiânia;GO
+44;Otávio Martins;M;45;Salvador;BA
+45;Lucas Souza;F;53;Florianópolis;SC
+46;Diego Oliveira;F;43;Goiânia;GO
+47;Gabriela Araújo;F;27;Curitiba;PR
+48;Diego Santos;M;40;Curitiba;PR
+49;Diego Oliveira;F;27;Goiânia;GO
+50;Carla Gomes;F;23;São Paulo;SP
+51;Rafael Barbosa;F;53;Brasília;DF
+52;Natália Silva;M;16;Belo Horizonte;MG
+53;Matheus Araújo;M;16;Porto Alegre;RS
+54;Thiago Barbosa;F;50;Goiânia;GO
+55;João Carvalho;F;22;Curitiba;PR
+56;Larissa Souza;F;28;Santos;SP
+57;Rafael Lima;F;40;Campinas;SP
+58;Carla Santos;F;34;Belo Horizonte;MG
+59;Daniel Gomes;F;26;Brasília;DF
+60;Vanessa Costa;M;27;Campinas;SP
+61;Pedro Costa;F;35;Curitiba;PR
+62;João Araújo;M;42;Niterói;RJ
+63;Mariana Santos;F;16;Vitória;ES
+64;Carla Carvalho;M;47;Rio de Janeiro;RJ
+65;Matheus Fernandes;F;44;Belo Horizonte;MG
+66;Patrícia Almeida;F;28;Belo Horizonte;MG
+67;Letícia Almeida;F;41;Niterói;RJ
+68;Juliana Oliveira;F;33;Rio de Janeiro;RJ
+69;João Carvalho;M;40;Porto Alegre;RS
+70;Sofia Barbosa;M;52;Porto Alegre;RS
+71;Matheus Souza;F;21;Vitória;ES
+72;Ana Costa;F;19;São Paulo;SP
+73;Isabela Lima;M;23;Niterói;RJ
+74;Daniel Santos;F;31;São Paulo;SP
+75;Bruno Fernandes;F;32;Fortaleza;CE
+76;Juliana Souza;M;37;Salvador;BA
+77;Pedro Gomes;F;26;Curitiba;PR
+78;Otávio Pereira;F;48;Florianópolis;SC
+79;Felipe Lima;M;55;Florianópolis;SC
+80;Gustavo Martins;F;39;Salvador;BA
+81;Felipe Oliveira;M;52;Porto Alegre;RS
+82;Gabriela Araújo;M;18;Curitiba;PR
+83;Letícia Gomes;F;43;Porto Alegre;RS
+84;Isabela Santos;M;37;Salvador;BA
+85;Camila Rocha;M;41;Salvador;BA
+86;Felipe Ribeiro;F;33;Porto Alegre;RS
+87;Yasmin Martins;M;34;Rio de Janeiro;RJ
+88;Sofia Oliveira;M;25;Campinas;SP
+89;Vanessa Carvalho;M;48;Vitória;ES
+90;Matheus Carvalho;M;39;Fortaleza;CE
+91;Carla Costa;M;32;Brasília;DF
+92;João Almeida;M;30;Vitória;ES
+93;Natália Almeida;F;42;Salvador;BA
+94;Pedro Lima;M;52;Brasília;DF
+95;Thiago Silva;M;33;Brasília;DF
+96;Yasmin Costa;M;48;Campinas;SP
+97;Patrícia Carvalho;M;44;Recife;PE
+98;Felipe Santos;M;16;Santos;SP
+99;Pedro Costa;F;44;Fortaleza;CE
+100;João Gomes;F;17;Niterói;RJ
+101;Ana Souza;F;52;Belo Horizonte;MG
+102;Carla Araújo;M;34;Goiânia;GO
+103;Camila Carvalho;M;27;Vitória;ES
+104;Beatriz Silva;F;36;Niterói;RJ
+105;Otávio Gomes;F;42;Goiânia;GO
+106;Bruno Gomes;F;18;Recife;PE
+107;Eduarda Araújo;M;60;Recife;PE
+108;Letícia Martins;M;28;Campinas;SP
+109;Felipe Barbosa;M;35;Vitória;ES
+110;Isabela Barbosa;F;45;Niterói;RJ
+111;Patrícia Santos;M;37;Porto Alegre;RS
+112;Thiago Santos;F;46;Vitória;ES
+113;Henrique Rocha;F;34;Belo Horizonte;MG
+114;Larissa Araújo;M;31;Brasília;DF
+115;Gabriela Martins;M;49;São Paulo;SP
+116;Ana Rocha;M;27;Santos;SP
+117;Marcos Almeida;M;53;São Paulo;SP
+118;Thiago Gomes;M;16;Brasília;DF
+119;Isabela Martins;M;46;Curitiba;PR
+120;Gustavo Rocha;F;37;Niterói;RJ
+121;Patrícia Pereira;F;49;Florianópolis;SC
+122;Ana Santos;M;27;Niterói;RJ
+123;Diego Araújo;F;47;Belo Horizonte;MG
+124;Patrícia Costa;M;39;Curitiba;PR
+125;Juliana Rocha;M;36;Goiânia;GO
+126;Letícia Santos;M;16;Porto Alegre;RS
+127;Lucas Souza;M;36;São Paulo;SP
+128;Bruno Silva;F;40;Niterói;RJ
+129;Letícia Silva;F;36;Curitiba;PR
+130;Vanessa Carvalho;M;49;Rio de Janeiro;RJ
+131;Isabela Fernandes;F;16;Santos;SP
+132;Daniel Lima;M;16;Santos;SP
+133;Vanessa Silva;M;16;Rio de Janeiro;RJ
+134;Natália Carvalho;F;23;Brasília;DF
+135;Beatriz Gomes;F;32;Campinas;SP
+136;Yasmin Oliveira;F;26;Niterói;RJ
+137;Thiago Martins;M;51;Salvador;BA
+138;Diego Martins;M;43;São Paulo;SP
+139;Otávio Fernandes;M;32;Rio de Janeiro;RJ
+140;Sofia Ribeiro;M;23;Santos;SP
+141;Otávio Ribeiro;M;49;Recife;PE
+142;Isabela Araújo;F;17;Rio de Janeiro;RJ
+143;Patrícia Rocha;M;59;Goiânia;GO
+144;Rafael Carvalho;M;40;Belo Horizonte;MG
+145;Isabela Costa;M;49;Goiânia;GO
+146;Thiago Silva;F;23;Porto Alegre;RS
+147;Henrique Martins;M;27;Rio de Janeiro;RJ
+148;Camila Barbosa;M;32;Recife;PE
+149;Ana Santos;M;39;Goiânia;GO
+150;Pedro Fernandes;M;54;Porto Alegre;RS
+151;Sofia Fernandes;M;51;Fortaleza;CE
+152;Beatriz Araújo;M;35;Salvador;BA
+153;Isabela Gomes;F;34;Porto Alegre;RS
+154;Thiago Lima;F;25;Santos;SP
+155;Lucas Barbosa;M;30;Curitiba;PR
+156;Yasmin Almeida;F;16;Fortaleza;CE
+157;Gabriela Almeida;F;29;Florianópolis;SC
+158;Thiago Pereira;M;43;Santos;SP
+159;Bruno Almeida;F;23;São Paulo;SP
+160;Diego Silva;M;20;Rio de Janeiro;RJ
+161;Rafael Araújo;M;37;Recife;PE
+162;Rafael Oliveira;F;39;Florianópolis;SC
+163;Rafael Santos;F;48;Brasília;DF
+164;Carla Gomes;F;53;Porto Alegre;RS
+165;Mariana Martins;F;37;Fortaleza;CE
+166;Patrícia Almeida;M;24;Vitória;ES
+167;Vanessa Souza;F;43;Porto Alegre;RS
+168;Isabela Santos;F;33;Curitiba;PR
+169;Felipe Santos;F;49;Curitiba;PR
+170;Rafael Almeida;F;36;Campinas;SP
+171;João Almeida;M;43;Curitiba;PR
+172;Gustavo Carvalho;M;39;Porto Alegre;RS
+173;Thiago Gomes;F;54;Rio de Janeiro;RJ
+174;Bruno Lima;M;23;Rio de Janeiro;RJ
+175;Lucas Almeida;M;49;Campinas;SP
+176;Natália Ribeiro;M;48;Santos;SP
+177;Carla Souza;M;34;Recife;PE
+178;Carla Gomes;F;19;São Paulo;SP
+179;Pedro Ribeiro;F;36;Goiânia;GO
+180;Camila Araújo;M;28;Fortaleza;CE
+181;Vanessa Martins;M;49;Belo Horizonte;MG
+182;Larissa Costa;F;33;Brasília;DF
+183;Felipe Costa;M;32;Florianópolis;SC
+184;Letícia Souza;M;26;Brasília;DF
+185;Larissa Ribeiro;M;51;Rio de Janeiro;RJ
+186;Sofia Silva;M;49;Florianópolis;SC
+187;Bruno Carvalho;M;25;Brasília;DF
+188;Mariana Souza;F;26;Recife;PE
+189;Thiago Pereira;M;18;Porto Alegre;RS
+190;Ana Gomes;F;43;Rio de Janeiro;RJ
+191;Thiago Silva;M;67;Porto Alegre;RS
+192;Daniel Araújo;F;56;Vitória;ES
+193;Letícia Pereira;M;45;Niterói;RJ
+194;Isabela Martins;M;31;Santos;SP
+195;Henrique Araújo;F;16;Recife;PE
+196;Lucas Pereira;F;54;Fortaleza;CE
+197;Mariana Martins;M;49;Porto Alegre;RS
+198;Ana Almeida;M;30;Florianópolis;SC
+199;Vanessa Barbosa;F;22;Florianópolis;SC
+200;Thiago Rocha;M;40;Salvador;BA
+201;Larissa Carvalho;F;28;Vitória;ES
+202;Otávio Souza;M;32;Goiânia;GO
+203;Rafael Rocha;M;57;Santos;SP
+204;Eduarda Barbosa;F;34;Niterói;RJ
+205;Sofia Costa;F;45;Belo Horizonte;MG
+206;Matheus Araújo;F;26;Fortaleza;CE
+207;Eduarda Martins;F;54;Santos;SP
+208;Larissa Rocha;F;45;Porto Alegre;RS
+209;Larissa Rocha;M;18;Florianópolis;SC
+210;Diego Souza;F;18;Recife;PE
+211;Camila Almeida;F;35;Curitiba;PR
+212;Mariana Oliveira;M;23;Rio de Janeiro;RJ
+213;Beatriz Almeida;F;56;Belo Horizonte;MG
+214;Marcos Fernandes;M;42;Porto Alegre;RS
+215;Henrique Martins;F;38;Belo Horizonte;MG
+216;Natália Gomes;M;40;Florianópolis;SC
+217;Vanessa Pereira;F;27;Vitória;ES
+218;Pedro Silva;M;38;Porto Alegre;RS
+219;João Lima;F;25;Vitória;ES
+220;João Martins;M;39;Campinas;SP
+221;Diego Almeida;F;59;Recife;PE
+222;Henrique Rocha;M;35;Rio de Janeiro;RJ
+223;João Almeida;F;53;Campinas;SP
+224;Ana Souza;M;33;Porto Alegre;RS
+225;Juliana Almeida;F;27;Florianópolis;SC
+226;Gabriela Ribeiro;F;29;Niterói;RJ
+227;Daniel Souza;M;36;Niterói;RJ
+228;Lucas Pereira;F;32;Salvador;BA
+229;João Costa;M;38;Vitória;ES
+230;Juliana Fernandes;M;41;Fortaleza;CE
+231;Felipe Ribeiro;M;45;Florianópolis;SC
+232;Larissa Oliveira;M;33;Florianópolis;SC
+233;Eduarda Gomes;M;57;Rio de Janeiro;RJ
+234;Carla Rocha;F;31;Salvador;BA
+235;Thiago Oliveira;M;22;Porto Alegre;RS
+236;Vanessa Rocha;M;50;Porto Alegre;RS
+237;Pedro Gomes;M;60;Rio de Janeiro;RJ
+238;Larissa Gomes;F;39;Fortaleza;CE
+239;Letícia Araújo;M;32;Niterói;RJ
+240;Bruno Almeida;M;31;São Paulo;SP
+241;Daniel Gomes;F;27;Rio de Janeiro;RJ
+242;Beatriz Martins;F;43;Santos;SP
+243;Otávio Oliveira;M;16;Vitória;ES
+244;Bruno Fernandes;F;17;Porto Alegre;RS
+245;Patrícia Gomes;M;50;Recife;PE
+246;Juliana Fernandes;F;46;Fortaleza;CE
+247;Isabela Carvalho;F;57;Brasília;DF
+248;Pedro Carvalho;F;28;Rio de Janeiro;RJ
+249;Gustavo Costa;F;57;São Paulo;SP
+250;Carla Carvalho;F;34;Curitiba;PR
+251;Diego Gomes;M;39;Florianópolis;SC
+252;Ana Ribeiro;F;16;Campinas;SP
+253;Thiago Ribeiro;F;54;Belo Horizonte;MG
+254;Ana Fernandes;F;51;Belo Horizonte;MG
+255;Larissa Silva;F;35;Campinas;SP
+256;Sofia Oliveira;F;42;Brasília;DF
+257;Patrícia Fernandes;F;27;Recife;PE
+258;Bruno Almeida;M;38;Campinas;SP
+259;Ana Souza;M;43;Niterói;RJ
+260;Rafael Araújo;F;25;Rio de Janeiro;RJ
+261;Carla Costa;F;44;Vitória;ES
+262;Vanessa Costa;M;39;Niterói;RJ
+263;Sofia Almeida;M;23;Campinas;SP
+264;Beatriz Oliveira;F;35;Goiânia;GO
+265;Patrícia Gomes;M;29;Brasília;DF
+266;Lucas Oliveira;M;47;Brasília;DF
+267;Larissa Ribeiro;M;53;Brasília;DF
+268;Carla Santos;F;30;Recife;PE
+269;Otávio Oliveira;M;41;Rio de Janeiro;RJ
+270;Thiago Costa;F;21;Campinas;SP
+271;Marcos Martins;F;51;Brasília;DF
+272;Daniel Carvalho;F;32;Salvador;BA
+273;Rafael Gomes;F;26;Niterói;RJ
+274;Mariana Ribeiro;F;48;Rio de Janeiro;RJ
+275;Otávio Silva;M;45;Goiânia;GO
+276;João Costa;M;37;Goiânia;GO
+277;Felipe Pereira;M;53;São Paulo;SP
+278;Carla Carvalho;M;44;São Paulo;SP
+279;Patrícia Costa;F;22;Brasília;DF
+280;Vanessa Santos;F;49;Goiânia;GO
+281;Felipe Souza;F;33;Belo Horizonte;MG
+282;Yasmin Araújo;M;53;Recife;PE
+283;Gabriela Oliveira;M;27;Porto Alegre;RS
+284;Vanessa Barbosa;M;40;Niterói;RJ
+285;Henrique Rocha;F;46;São Paulo;SP
+286;Mariana Pereira;M;36;Curitiba;PR
+287;Larissa Oliveira;F;23;Porto Alegre;RS
+288;Natália Gomes;M;36;Belo Horizonte;MG
+289;Natália Souza;M;62;Rio de Janeiro;RJ
+290;Larissa Martins;M;39;Florianópolis;SC
+291;Camila Martins;M;37;Santos;SP
+292;Felipe Araújo;M;37;Salvador;BA
+293;Otávio Oliveira;F;24;Rio de Janeiro;RJ
+294;Natália Almeida;M;40;Rio de Janeiro;RJ
+295;Larissa Lima;F;30;Curitiba;PR
+296;Gabriela Fernandes;M;35;Fortaleza;CE
+297;Letícia Pereira;F;43;Santos;SP
+298;Yasmin Pereira;F;41;Belo Horizonte;MG
+299;Mariana Barbosa;M;36;Belo Horizonte;MG
+300;Pedro Costa;M;16;Recife;PE
+301;Patrícia Santos;M;26;Belo Horizonte;MG
+302;Vanessa Souza;M;39;Porto Alegre;RS
+303;Carla Almeida;M;32;Fortaleza;CE
+304;João Santos;F;37;Florianópolis;SC
+305;Yasmin Rocha;M;16;Campinas;SP
+306;Juliana Souza;M;21;Santos;SP
+307;Gustavo Carvalho;M;24;Vitória;ES
+308;Patrícia Oliveira;M;27;São Paulo;SP
+309;Carla Lima;F;36;Santos;SP
+310;Sofia Lima;M;48;Recife;PE
+311;Matheus Almeida;M;26;Salvador;BA
+312;Bruno Costa;F;41;Campinas;SP
+313;Daniel Rocha;M;35;Salvador;BA
+314;Yasmin Pereira;M;59;Vitória;ES
+315;Vanessa Pereira;M;29;Rio de Janeiro;RJ
+316;Natália Pereira;F;52;Niterói;RJ
+317;Thiago Rocha;M;42;Porto Alegre;RS
+318;Lucas Santos;M;19;Florianópolis;SC
+319;Marcos Silva;M;25;Fortaleza;CE
+320;Mariana Barbosa;F;63;Salvador;BA
+321;Eduarda Pereira;F;30;Curitiba;PR
+322;Mariana Souza;M;56;Fortaleza;CE
+323;Mariana Pereira;M;40;Vitória;ES
+324;Mariana Lima;M;42;Santos;SP
+325;Otávio Fernandes;F;52;São Paulo;SP
+326;Lucas Araújo;F;32;Goiânia;GO
+327;Henrique Almeida;M;42;Fortaleza;CE
+328;Vanessa Araújo;M;31;Niterói;RJ
+329;João Rocha;M;57;Goiânia;GO
+330;Yasmin Pereira;M;31;Goiânia;GO
+331;Camila Barbosa;M;30;São Paulo;SP
+332;Sofia Oliveira;M;34;Florianópolis;SC
+333;Mariana Lima;M;22;Rio de Janeiro;RJ
+334;Otávio Santos;F;40;Florianópolis;SC
+335;Patrícia Fernandes;F;25;Florianópolis;SC
+336;Henrique Rocha;F;42;Salvador;BA
+337;Henrique Silva;M;56;Salvador;BA
+338;Larissa Pereira;F;26;Niterói;RJ
+339;João Barbosa;F;36;São Paulo;SP
+340;Ana Santos;F;22;Campinas;SP
+341;Gabriela Pereira;M;43;Porto Alegre;RS
+342;Daniel Souza;F;42;Porto Alegre;RS
+343;Camila Araújo;F;55;Brasília;DF
+344;Thiago Silva;F;52;Campinas;SP
+345;Eduarda Almeida;M;47;Santos;SP
+346;Otávio Lima;F;36;Campinas;SP
+347;Marcos Santos;F;25;Fortaleza;CE
+348;Natália Fernandes;M;44;Niterói;RJ
+349;Ana Fernandes;F;25;Santos;SP
+350;Daniel Costa;F;52;Niterói;RJ
+351;Marcos Costa;F;44;São Paulo;SP
+352;Rafael Lima;F;20;Santos;SP
+353;Beatriz Araújo;F;35;Rio de Janeiro;RJ
+354;Juliana Souza;M;39;Curitiba;PR
+355;João Rocha;M;35;Vitória;ES
+356;João Fernandes;F;56;Curitiba;PR
+357;Camila Costa;M;44;Florianópolis;SC
+358;Natália Araújo;M;44;Vitória;ES
+359;Felipe Barbosa;M;21;Salvador;BA
+360;Gustavo Santos;M;51;Porto Alegre;RS
+361;Otávio Lima;M;33;Rio de Janeiro;RJ
+362;João Almeida;M;40;Niterói;RJ
+363;Beatriz Martins;F;31;Campinas;SP
+364;Lucas Fernandes;M;25;São Paulo;SP
+365;Camila Souza;F;30;Porto Alegre;RS
+366;Gustavo Lima;F;25;Fortaleza;CE
+367;Diego Araújo;F;42;Belo Horizonte;MG
+368;Marcos Fernandes;M;42;Niterói;RJ
+369;Bruno Pereira;M;46;Campinas;SP
+370;Carla Pereira;M;32;Goiânia;GO
+371;Larissa Ribeiro;F;38;Brasília;DF
+372;Rafael Rocha;F;35;Belo Horizonte;MG
+373;Mariana Ribeiro;M;39;Porto Alegre;RS
+374;Matheus Barbosa;F;52;Santos;SP
+375;Eduarda Santos;M;44;Rio de Janeiro;RJ
+376;Gustavo Costa;M;52;Rio de Janeiro;RJ
+377;Carla Almeida;M;47;Santos;SP
+378;Beatriz Lima;M;20;Vitória;ES
+379;Henrique Oliveira;F;38;Fortaleza;CE
+380;Ana Fernandes;M;27;Recife;PE
+381;Gustavo Pereira;F;47;Recife;PE
+382;Lucas Barbosa;M;40;Santos;SP
+383;Otávio Santos;F;52;Goiânia;GO
+384;Patrícia Fernandes;F;33;Recife;PE
+385;Letícia Lima;F;16;Vitória;ES
+386;Letícia Oliveira;F;46;São Paulo;SP
+387;Felipe Lima;M;43;Porto Alegre;RS
+388;Juliana Almeida;F;32;Fortaleza;CE
+389;Gabriela Ribeiro;F;24;Porto Alegre;RS
+390;Sofia Lima;F;24;Rio de Janeiro;RJ
+391;Pedro Costa;F;37;Belo Horizonte;MG
+392;Camila Ribeiro;F;33;São Paulo;SP
+393;Vanessa Martins;F;19;Goiânia;GO
+394;Camila Almeida;M;36;Porto Alegre;RS
+395;Gustavo Rocha;M;18;Curitiba;PR
+396;Patrícia Martins;M;41;Belo Horizonte;MG
+397;Gabriela Costa;F;28;Recife;PE
+398;Diego Fernandes;M;53;Santos;SP
+399;Mariana Fernandes;F;30;Belo Horizonte;MG
+400;Patrícia Gomes;F;48;Porto Alegre;RS
+401;Bruno Almeida;M;44;Rio de Janeiro;RJ
+402;Juliana Lima;M;26;Florianópolis;SC
+403;Vanessa Costa;F;37;Vitória;ES
+404;Patrícia Barbosa;M;21;Fortaleza;CE
+405;Ana Santos;M;16;Recife;PE
+406;Vanessa Fernandes;F;34;Curitiba;PR
+407;João Barbosa;M;35;São Paulo;SP
+408;Otávio Pereira;M;37;Rio de Janeiro;RJ
+409;Marcos Rocha;M;39;Santos;SP
+410;Gabriela Fernandes;M;37;Fortaleza;CE
+411;Natália Araújo;M;43;Rio de Janeiro;RJ
+412;Daniel Pereira;F;21;Campinas;SP
+413;Marcos Costa;M;36;Brasília;DF
+414;Natália Souza;F;28;Fortaleza;CE
+415;Eduarda Costa;M;29;São Paulo;SP
+416;Sofia Pereira;M;35;Vitória;ES
+417;Yasmin Costa;F;23;Vitória;ES
+418;João Costa;M;46;Florianópolis;SC
+419;Vanessa Almeida;M;40;Santos;SP
+420;Daniel Martins;M;25;Niterói;RJ
+421;Juliana Silva;M;34;Goiânia;GO
+422;Vanessa Gomes;F;53;Goiânia;GO
+423;Rafael Lima;M;46;Campinas;SP
+424;Vanessa Oliveira;F;50;São Paulo;SP
+425;Patrícia Costa;M;46;São Paulo;SP
+426;Sofia Barbosa;F;50;Brasília;DF
+427;Eduarda Carvalho;M;49;Santos;SP
+428;Larissa Lima;M;35;Brasília;DF
+429;Thiago Costa;M;25;Vitória;ES
+430;Camila Ribeiro;M;16;Niterói;RJ
+431;Henrique Ribeiro;M;41;Curitiba;PR
+432;Mariana Almeida;F;67;Porto Alegre;RS
+433;Beatriz Barbosa;M;20;Santos;SP
+434;Gustavo Ribeiro;M;37;Vitória;ES
+435;Vanessa Rocha;M;48;Rio de Janeiro;RJ
+436;Eduarda Almeida;F;16;Goiânia;GO
+437;Beatriz Santos;M;51;Porto Alegre;RS
+438;Rafael Carvalho;F;27;Santos;SP
+439;Thiago Ribeiro;M;46;Florianópolis;SC
+440;Henrique Gomes;F;48;Campinas;SP
+441;Juliana Gomes;F;47;Niterói;RJ
+442;Rafael Oliveira;F;40;Santos;SP
+443;Thiago Lima;M;21;São Paulo;SP
+444;Rafael Carvalho;M;16;Recife;PE
+445;João Souza;F;30;Salvador;BA
+446;Lucas Souza;F;28;Santos;SP
+447;Juliana Lima;F;48;Brasília;DF
+448;Felipe Almeida;F;35;Recife;PE
+449;João Oliveira;M;28;São Paulo;SP
+450;Sofia Barbosa;F;71;Fortaleza;CE
+451;Sofia Araújo;M;38;Florianópolis;SC
+452;Lucas Araújo;M;41;Belo Horizonte;MG
+453;Felipe Silva;M;39;Santos;SP
+454;Gabriela Lima;M;20;Goiânia;GO
+455;Otávio Costa;F;31;Florianópolis;SC
+456;Rafael Costa;F;39;Belo Horizonte;MG
+457;Isabela Rocha;F;27;São Paulo;SP
+458;João Silva;M;39;Salvador;BA
+459;Marcos Gomes;F;29;Niterói;RJ
+460;Natália Almeida;F;24;Belo Horizonte;MG
+461;Matheus Almeida;M;29;Niterói;RJ
+462;Rafael Pereira;M;30;Belo Horizonte;MG
+463;Yasmin Fernandes;M;28;Santos;SP
+464;Thiago Carvalho;F;16;Goiânia;GO
+465;Mariana Santos;M;24;Niterói;RJ
+466;Vanessa Oliveira;F;33;Vitória;ES
+467;Thiago Carvalho;F;48;Florianópolis;SC
+468;Daniel Carvalho;M;56;Recife;PE
+469;Juliana Araújo;F;22;Rio de Janeiro;RJ
+470;Vanessa Souza;M;40;Recife;PE
+471;Gustavo Almeida;F;18;Niterói;RJ
+472;Gabriela Santos;F;49;Santos;SP
+473;Marcos Santos;F;40;Brasília;DF
+474;Rafael Souza;M;34;Vitória;ES
+475;Felipe Pereira;M;18;Brasília;DF
+476;Diego Rocha;M;53;Recife;PE
+477;Pedro Pereira;M;63;Rio de Janeiro;RJ
+478;Sofia Pereira;F;61;Brasília;DF
+479;Ana Silva;M;17;Florianópolis;SC
+480;Thiago Rocha;F;40;Brasília;DF
+481;Patrícia Fernandes;F;31;Curitiba;PR
+482;Mariana Oliveira;F;63;Santos;SP
+483;Pedro Martins;F;36;Goiânia;GO
+484;Bruno Araújo;F;40;Campinas;SP
+485;Lucas Souza;M;22;Curitiba;PR
+486;Diego Souza;F;41;Goiânia;GO
+487;João Gomes;M;17;Fortaleza;CE
+488;Larissa Gomes;M;26;Florianópolis;SC
+489;Eduarda Gomes;M;34;Vitória;ES
+490;Juliana Lima;M;40;Campinas;SP
+491;Rafael Souza;M;52;Fortaleza;CE
+492;Sofia Costa;M;29;Goiânia;GO
+493;Eduarda Almeida;M;42;Brasília;DF
+494;Diego Gomes;M;49;Curitiba;PR
+495;Beatriz Pereira;M;49;Florianópolis;SC
+496;Thiago Pereira;M;28;Brasília;DF
+497;Isabela Carvalho;M;19;Curitiba;PR
+498;Marcos Santos;F;16;Florianópolis;SC
+499;Isabela Rocha;F;41;São Paulo;SP
+500;Vanessa Carvalho;M;30;Goiânia;GO
+501;Diego Costa;M;38;Curitiba;PR
+502;Gabriela Oliveira;M;35;Vitória;ES
+503;Henrique Carvalho;M;49;Vitória;ES
+504;João Rocha;M;28;Goiânia;GO
+505;Camila Fernandes;M;34;Fortaleza;CE
+506;Patrícia Oliveira;M;50;Recife;PE
+507;Letícia Costa;F;27;Goiânia;GO
+508;Diego Gomes;F;45;Campinas;SP
+509;Isabela Martins;M;42;São Paulo;SP
+510;Vanessa Gomes;M;44;Brasília;DF
+511;Camila Costa;M;37;Fortaleza;CE
+512;Camila Barbosa;M;22;Santos;SP
+513;Lucas Fernandes;F;45;Belo Horizonte;MG
+514;Matheus Souza;F;47;Belo Horizonte;MG
+515;Diego Santos;F;37;Florianópolis;SC
+516;Camila Gomes;F;23;Florianópolis;SC
+517;Eduarda Silva;F;24;Santos;SP
+518;Camila Barbosa;M;35;Campinas;SP
+519;Ana Martins;F;55;São Paulo;SP
+520;João Silva;M;38;Fortaleza;CE
+521;Matheus Lima;F;48;Goiânia;GO
+522;Gabriela Ribeiro;M;28;Curitiba;PR
+523;Gustavo Rocha;F;27;Porto Alegre;RS
+524;Henrique Gomes;M;44;Campinas;SP
+525;Letícia Santos;F;45;Niterói;RJ
+526;Rafael Souza;F;42;Fortaleza;CE
+527;Felipe Santos;M;45;Santos;SP
+528;Vanessa Oliveira;F;21;Salvador;BA
+529;Gabriela Barbosa;M;40;Curitiba;PR
+530;Isabela Souza;F;37;Vitória;ES
+531;Diego Costa;F;51;Vitória;ES
+532;Letícia Rocha;F;32;Goiânia;GO
+533;Felipe Gomes;M;29;Porto Alegre;RS
+534;Mariana Pereira;F;22;Brasília;DF
+535;Lucas Fernandes;F;43;Fortaleza;CE
+536;Larissa Rocha;M;41;Rio de Janeiro;RJ
+537;Camila Ribeiro;M;24;São Paulo;SP
+538;Otávio Lima;M;36;Brasília;DF
+539;Mariana Almeida;F;34;Rio de Janeiro;RJ
+540;Natália Pereira;M;31;Belo Horizonte;MG
+541;Marcos Oliveira;F;46;Salvador;BA
+542;Mariana Ribeiro;F;36;Salvador;BA
+543;Carla Lima;M;21;Belo Horizonte;MG
+544;Daniel Silva;F;40;Brasília;DF
+545;Thiago Santos;M;37;Salvador;BA
+546;Natália Santos;F;34;Brasília;DF
+547;Sofia Lima;M;40;Campinas;SP
+548;Rafael Pereira;F;44;Porto Alegre;RS
+549;Otávio Ribeiro;M;29;Belo Horizonte;MG
+550;Isabela Gomes;M;55;Salvador;BA
+551;Yasmin Carvalho;M;44;Campinas;SP
+552;Larissa Rocha;M;42;Brasília;DF
+553;Larissa Martins;F;30;Recife;PE
+554;Gabriela Barbosa;M;51;Santos;SP
+555;Natália Costa;M;34;Belo Horizonte;MG
+556;Gustavo Gomes;M;19;Campinas;SP
+557;Isabela Rocha;M;47;Brasília;DF
+558;Thiago Lima;F;46;Campinas;SP
+559;Patrícia Carvalho;M;42;Santos;SP
+560;Letícia Martins;M;16;Rio de Janeiro;RJ
+561;Camila Almeida;F;35;Belo Horizonte;MG
+562;Gustavo Rocha;F;42;Brasília;DF
+563;Yasmin Barbosa;M;16;Recife;PE
+564;Beatriz Martins;F;30;Florianópolis;SC
+565;Marcos Santos;F;38;Goiânia;GO
+566;Felipe Souza;M;18;Salvador;BA
+567;Larissa Martins;F;45;Goiânia;GO
+568;Lucas Gomes;M;36;Fortaleza;CE
+569;Natália Araújo;F;34;Salvador;BA
+570;João Martins;F;38;Rio de Janeiro;RJ
+571;Letícia Pereira;M;30;Rio de Janeiro;RJ
+572;Sofia Barbosa;M;48;Curitiba;PR
+573;Daniel Araújo;M;31;Recife;PE
+574;Beatriz Oliveira;F;45;Goiânia;GO
+575;Larissa Oliveira;F;53;Florianópolis;SC
+576;Felipe Lima;M;27;Fortaleza;CE
+577;Otávio Araújo;F;41;Fortaleza;CE
+578;Camila Martins;M;19;Belo Horizonte;MG
+579;Lucas Carvalho;M;26;São Paulo;SP
+580;Gabriela Carvalho;M;29;Santos;SP
+581;Beatriz Santos;F;40;Goiânia;GO
+582;Larissa Carvalho;M;21;Salvador;BA
+583;Isabela Barbosa;M;22;Rio de Janeiro;RJ
+584;Daniel Fernandes;M;26;Campinas;SP
+585;Patrícia Lima;M;49;Florianópolis;SC
+586;Eduarda Costa;F;28;Niterói;RJ
+587;João Oliveira;F;31;Curitiba;PR
+588;Otávio Pereira;M;40;Brasília;DF
+589;Felipe Barbosa;F;22;Brasília;DF
+590;Felipe Costa;M;31;Belo Horizonte;MG
+591;Bruno Fernandes;F;28;Campinas;SP
+592;Thiago Barbosa;M;36;Brasília;DF
+593;Rafael Martins;M;31;Niterói;RJ
+594;Gustavo Gomes;M;36;São Paulo;SP
+595;Isabela Gomes;M;42;São Paulo;SP
+596;Mariana Barbosa;F;47;Santos;SP
+597;Daniel Ribeiro;M;16;Campinas;SP
+598;Lucas Araújo;F;30;Goiânia;GO
+599;Daniel Gomes;M;38;Brasília;DF
+600;Marcos Santos;M;33;Porto Alegre;RS
+601;Daniel Gomes;F;41;Florianópolis;SC
+602;Diego Martins;F;21;Salvador;BA
+603;Eduarda Carvalho;F;41;Campinas;SP
+604;Isabela Lima;M;21;Fortaleza;CE
+605;João Almeida;M;49;Santos;SP
+606;Pedro Oliveira;F;31;Vitória;ES
+607;Gustavo Martins;F;60;Goiânia;GO
+608;Beatriz Pereira;F;34;Belo Horizonte;MG
+609;Beatriz Costa;F;37;Belo Horizonte;MG
+610;Eduarda Ribeiro;M;18;Recife;PE
+611;Patrícia Santos;F;19;Brasília;DF
+612;Matheus Fernandes;M;47;Santos;SP
+613;Larissa Silva;F;34;Recife;PE
+614;Beatriz Fernandes;F;22;Niterói;RJ
+615;Thiago Rocha;F;57;Goiânia;GO
+616;Isabela Costa;M;31;Recife;PE
+617;Thiago Pereira;M;42;Salvador;BA
+618;Bruno Souza;F;16;Goiânia;GO
+619;Gustavo Araújo;F;52;Niterói;RJ
+620;Patrícia Silva;M;52;Recife;PE
+621;Beatriz Pereira;M;51;Curitiba;PR
+622;Carla Fernandes;M;59;Porto Alegre;RS
+623;Marcos Lima;F;27;Rio de Janeiro;RJ
+624;Mariana Gomes;M;42;Santos;SP
+625;Carla Oliveira;F;37;Niterói;RJ
+626;Henrique Araújo;F;40;Campinas;SP
+627;Beatriz Costa;F;48;São Paulo;SP
+628;Rafael Santos;F;35;Belo Horizonte;MG
+629;Carla Oliveira;F;26;Brasília;DF
+630;Natália Pereira;F;58;Belo Horizonte;MG
+631;Sofia Silva;F;18;Rio de Janeiro;RJ
+632;Lucas Pereira;M;43;Niterói;RJ
+633;Pedro Araújo;F;40;Campinas;SP
+634;Daniel Rocha;M;38;Goiânia;GO
+635;Larissa Pereira;F;35;Brasília;DF
+636;Yasmin Almeida;F;40;Fortaleza;CE
+637;Diego Almeida;F;21;Florianópolis;SC
+638;Natália Almeida;F;34;Santos;SP
+639;Juliana Gomes;M;29;Goiânia;GO
+640;Yasmin Santos;F;41;Niterói;RJ
+641;Matheus Costa;F;18;Salvador;BA
+642;Marcos Lima;M;50;Brasília;DF
+643;Carla Silva;F;44;Goiânia;GO
+644;Bruno Rocha;M;36;Vitória;ES
+645;Beatriz Martins;M;34;Niterói;RJ
+646;Thiago Pereira;M;31;Fortaleza;CE
+647;João Santos;F;42;Rio de Janeiro;RJ
+648;Natália Santos;M;34;Salvador;BA
+649;Otávio Gomes;F;36;Santos;SP
+650;Patrícia Souza;M;63;Rio de Janeiro;RJ
+651;Lucas Lima;F;42;Niterói;RJ
+652;Felipe Barbosa;M;36;São Paulo;SP
+653;Sofia Ribeiro;F;22;Fortaleza;CE
+654;Isabela Oliveira;F;50;Florianópolis;SC
+655;Gustavo Martins;M;26;Salvador;BA
+656;Camila Santos;M;34;Campinas;SP
+657;Sofia Fernandes;F;20;Recife;PE
+658;Felipe Ribeiro;F;36;Salvador;BA
+659;Vanessa Oliveira;F;35;Vitória;ES
+660;Diego Silva;F;35;Florianópolis;SC
+661;Rafael Fernandes;M;42;São Paulo;SP
+662;Bruno Martins;F;32;Florianópolis;SC
+663;Henrique Martins;M;35;Salvador;BA
+664;Daniel Souza;F;40;Salvador;BA
+665;Gustavo Souza;M;48;Curitiba;PR
+666;Mariana Almeida;M;41;Porto Alegre;RS
+667;Thiago Araújo;F;29;Rio de Janeiro;RJ
+668;João Gomes;M;43;Goiânia;GO
+669;Vanessa Barbosa;F;34;Salvador;BA
+670;Henrique Pereira;F;20;Goiânia;GO
+671;Otávio Silva;F;19;Vitória;ES
+672;Juliana Silva;M;31;Santos;SP
+673;Mariana Rocha;M;47;São Paulo;SP
+674;Otávio Barbosa;F;44;Curitiba;PR
+675;Beatriz Ribeiro;F;44;Belo Horizonte;MG
+676;Sofia Martins;M;38;Florianópolis;SC
+677;Lucas Santos;F;18;Recife;PE
+678;Carla Souza;M;35;Brasília;DF
+679;Eduarda Gomes;M;35;Niterói;RJ
+680;Natália Costa;M;46;Goiânia;GO
+681;Isabela Gomes;F;42;Recife;PE
+682;Vanessa Oliveira;F;33;Goiânia;GO
+683;Felipe Araújo;M;33;Rio de Janeiro;RJ
+684;Mariana Carvalho;M;41;Salvador;BA
+685;Patrícia Ribeiro;F;54;Porto Alegre;RS
+686;Letícia Souza;F;47;Porto Alegre;RS
+687;Diego Costa;F;43;Florianópolis;SC
+688;Natália Souza;M;40;Salvador;BA
+689;Letícia Lima;F;58;Porto Alegre;RS
+690;Lucas Gomes;F;29;Fortaleza;CE
+691;Daniel Pereira;F;58;Recife;PE
+692;Eduarda Carvalho;M;37;Curitiba;PR
+693;Pedro Santos;M;40;Salvador;BA
+694;Gabriela Araújo;F;33;Rio de Janeiro;RJ
+695;Juliana Costa;F;48;Rio de Janeiro;RJ
+696;Matheus Martins;M;39;Belo Horizonte;MG
+697;Ana Rocha;M;39;Recife;PE
+698;Isabela Ribeiro;M;43;Belo Horizonte;MG
+699;Eduarda Souza;F;27;Vitória;ES
+700;Thiago Barbosa;F;24;Vitória;ES
+701;Isabela Rocha;F;20;Rio de Janeiro;RJ
+702;Sofia Gomes;F;44;Goiânia;GO
+703;Gustavo Fernandes;M;22;Brasília;DF
+704;Vanessa Costa;M;32;Vitória;ES
+705;Felipe Silva;M;33;Porto Alegre;RS
+706;Mariana Ribeiro;F;34;Goiânia;GO
+707;Rafael Fernandes;F;41;Goiânia;GO
+708;Henrique Ribeiro;F;35;Niterói;RJ
+709;Henrique Rocha;M;70;Goiânia;GO
+710;Felipe Gomes;M;21;Belo Horizonte;MG
+711;Lucas Fernandes;F;32;Goiânia;GO
+712;Vanessa Pereira;F;25;Campinas;SP
+713;Gustavo Barbosa;M;37;Florianópolis;SC
+714;Henrique Gomes;F;38;São Paulo;SP
+715;Rafael Silva;M;43;Fortaleza;CE
+716;Larissa Lima;M;32;Belo Horizonte;MG
+717;Ana Pereira;F;39;São Paulo;SP
+718;Marcos Santos;M;16;Florianópolis;SC
+719;Pedro Rocha;F;30;Santos;SP
+720;Lucas Martins;M;45;Belo Horizonte;MG
+721;Larissa Lima;M;38;Niterói;RJ
+722;Natália Almeida;M;51;Belo Horizonte;MG
+723;Felipe Silva;M;48;Belo Horizonte;MG
+724;Bruno Lima;M;19;Campinas;SP
+725;Gustavo Gomes;F;42;Vitória;ES
+726;Carla Gomes;M;33;Santos;SP
+727;Felipe Santos;M;27;Salvador;BA
+728;Beatriz Santos;M;39;Curitiba;PR
+729;Gustavo Oliveira;F;48;Porto Alegre;RS
+730;Felipe Martins;M;39;Brasília;DF
+731;Natália Fernandes;M;47;Vitória;ES
+732;Vanessa Gomes;F;44;Florianópolis;SC
+733;Carla Souza;M;45;Recife;PE
+734;Carla Costa;F;37;Rio de Janeiro;RJ
+735;Natália Lima;F;16;Vitória;ES
+736;Larissa Barbosa;F;28;Rio de Janeiro;RJ
+737;Camila Lima;M;39;Brasília;DF
+738;Gabriela Martins;M;40;Curitiba;PR
+739;João Almeida;F;45;Niterói;RJ
+740;Letícia Barbosa;F;42;Fortaleza;CE
+741;Marcos Silva;M;55;São Paulo;SP
+742;Yasmin Barbosa;F;47;Niterói;RJ
+743;Ana Carvalho;F;16;Rio de Janeiro;RJ
+744;Diego Oliveira;M;16;Recife;PE
+745;Natália Barbosa;M;43;Goiânia;GO
+746;Thiago Rocha;F;30;Niterói;RJ
+747;Juliana Rocha;M;37;Salvador;BA
+748;Patrícia Ribeiro;F;39;Recife;PE
+749;Isabela Souza;F;36;Florianópolis;SC
+750;Pedro Fernandes;M;18;Rio de Janeiro;RJ
+751;Vanessa Gomes;F;47;Goiânia;GO
+752;Thiago Barbosa;F;17;Brasília;DF
+753;João Santos;M;51;Recife;PE
+754;Vanessa Pereira;F;25;Fortaleza;CE
+755;Patrícia Lima;F;57;Goiânia;GO
+756;Bruno Martins;F;32;Belo Horizonte;MG
+757;Otávio Carvalho;F;40;Niterói;RJ
+758;Lucas Santos;F;27;Vitória;ES
+759;Thiago Rocha;M;45;Brasília;DF
+760;Diego Silva;M;24;Vitória;ES
+761;Otávio Pereira;F;21;Rio de Janeiro;RJ
+762;Matheus Oliveira;F;29;Rio de Janeiro;RJ
+763;João Fernandes;M;34;Goiânia;GO
+764;Yasmin Barbosa;F;53;Campinas;SP
+765;Isabela Rocha;F;22;Belo Horizonte;MG
+766;Bruno Rocha;M;23;Brasília;DF
+767;Henrique Souza;M;58;Santos;SP
+768;Larissa Almeida;M;23;São Paulo;SP
+769;Letícia Barbosa;F;44;Porto Alegre;RS
+770;Lucas Araújo;M;34;Porto Alegre;RS
+771;Lucas Martins;F;39;Porto Alegre;RS
+772;Otávio Barbosa;M;43;Florianópolis;SC
+773;Bruno Lima;F;30;Florianópolis;SC
+774;Mariana Silva;F;49;Belo Horizonte;MG
+775;Juliana Carvalho;F;36;Curitiba;PR
+776;Marcos Carvalho;M;49;Vitória;ES
+777;Letícia Araújo;M;31;Salvador;BA
+778;Henrique Fernandes;M;31;São Paulo;SP
+779;Patrícia Lima;M;26;Campinas;SP
+780;Letícia Ribeiro;F;30;Belo Horizonte;MG
+781;Ana Rocha;F;44;Porto Alegre;RS
+782;Diego Gomes;F;49;Curitiba;PR
+783;Gabriela Ribeiro;M;16;Niterói;RJ
+784;Pedro Silva;M;33;Goiânia;GO
+785;Eduarda Lima;F;38;Vitória;ES
+786;Beatriz Ribeiro;M;52;Porto Alegre;RS
+787;Natália Fernandes;M;35;Vitória;ES
+788;Sofia Rocha;F;49;Niterói;RJ
+789;Sofia Fernandes;M;34;São Paulo;SP
+790;Larissa Ribeiro;M;41;Rio de Janeiro;RJ
+791;Isabela Ribeiro;M;41;Florianópolis;SC
+792;Juliana Souza;M;49;Curitiba;PR
+793;Larissa Pereira;F;16;Niterói;RJ
+794;Matheus Martins;M;16;Porto Alegre;RS
+795;Lucas Souza;F;25;Brasília;DF
+796;Thiago Barbosa;M;51;Niterói;RJ
+797;João Lima;F;32;Fortaleza;CE
+798;Isabela Lima;M;49;Santos;SP
+799;Carla Gomes;M;40;Niterói;RJ
+800;Gustavo Costa;M;59;Brasília;DF
+801;Vanessa Almeida;M;44;Porto Alegre;RS
+802;Camila Santos;M;25;Florianópolis;SC
+803;Gabriela Oliveira;M;23;Vitória;ES
+804;Diego Pereira;F;33;Florianópolis;SC
+805;Larissa Martins;M;50;Curitiba;PR
+806;Mariana Santos;M;54;Belo Horizonte;MG
+807;Camila Lima;M;35;Salvador;BA
+808;Gabriela Lima;F;35;Porto Alegre;RS
+809;Gustavo Santos;F;23;Recife;PE
+810;Otávio Barbosa;M;24;Brasília;DF
+811;Bruno Carvalho;M;60;São Paulo;SP
+812;Letícia Carvalho;F;28;Goiânia;GO
+813;Ana Gomes;F;32;Niterói;RJ
+814;Daniel Rocha;M;25;Belo Horizonte;MG
+815;Carla Souza;M;48;Belo Horizonte;MG
+816;Yasmin Costa;M;31;Fortaleza;CE
+817;Pedro Pereira;M;49;Vitória;ES
+818;Gabriela Lima;M;35;Goiânia;GO
+819;Henrique Gomes;F;36;São Paulo;SP
+820;Felipe Oliveira;M;38;Fortaleza;CE
+821;Camila Souza;M;42;Santos;SP
+822;Yasmin Souza;F;29;Fortaleza;CE
+823;Daniel Silva;F;31;Niterói;RJ
+824;Daniel Ribeiro;M;24;Brasília;DF
+825;Eduarda Carvalho;F;30;Santos;SP
+826;Sofia Ribeiro;F;52;Niterói;RJ
+827;Letícia Oliveira;F;31;Brasília;DF
+828;Gabriela Carvalho;M;56;Recife;PE
+829;Sofia Carvalho;M;33;Florianópolis;SC
+830;Thiago Barbosa;F;26;São Paulo;SP
+831;Matheus Barbosa;M;36;Santos;SP
+832;Matheus Oliveira;M;37;Rio de Janeiro;RJ
+833;Carla Santos;F;50;Belo Horizonte;MG
+834;João Ribeiro;M;26;Recife;PE
+835;Daniel Lima;F;42;São Paulo;SP
+836;Larissa Martins;F;26;Niterói;RJ
+837;Diego Souza;F;46;Rio de Janeiro;RJ
+838;Larissa Fernandes;M;21;Belo Horizonte;MG
+839;Isabela Santos;M;39;Campinas;SP
+840;Natália Araújo;M;29;Brasília;DF
+841;Natália Barbosa;M;23;Florianópolis;SC
+842;Eduarda Souza;F;18;Rio de Janeiro;RJ
+843;Otávio Barbosa;M;40;Rio de Janeiro;RJ
+844;Yasmin Silva;F;46;Salvador;BA
+845;Matheus Barbosa;F;45;Recife;PE
+846;Isabela Costa;F;27;Rio de Janeiro;RJ
+847;Diego Gomes;M;17;Santos;SP
+848;Daniel Martins;F;33;Campinas;SP
+849;Marcos Rocha;F;44;Recife;PE
+850;Bruno Silva;F;22;Campinas;SP
+851;Diego Barbosa;M;39;Fortaleza;CE
+852;Larissa Gomes;M;32;Recife;PE
+853;Bruno Gomes;M;28;Porto Alegre;RS
+854;Patrícia Araújo;F;41;Recife;PE
+855;Rafael Araújo;M;46;Florianópolis;SC
+856;Ana Oliveira;M;45;Niterói;RJ
+857;Bruno Silva;F;44;Brasília;DF
+858;João Carvalho;M;16;Niterói;RJ
+859;Marcos Souza;F;42;Salvador;BA
+860;Yasmin Barbosa;M;27;Goiânia;GO
+861;Patrícia Oliveira;F;36;Santos;SP
+862;Marcos Almeida;M;27;Salvador;BA
+863;Daniel Souza;F;16;Santos;SP
+864;Lucas Martins;F;37;Santos;SP
+865;Yasmin Carvalho;F;53;Porto Alegre;RS
+866;Patrícia Carvalho;M;52;Curitiba;PR
+867;Mariana Martins;F;56;Rio de Janeiro;RJ
+868;Daniel Araújo;M;25;Campinas;SP
+869;Vanessa Pereira;M;55;Niterói;RJ
+870;Matheus Martins;M;36;Fortaleza;CE
+871;Sofia Lima;F;35;Vitória;ES
+872;Pedro Costa;M;29;Brasília;DF
+873;Yasmin Gomes;M;27;Brasília;DF
+874;Patrícia Pereira;F;42;Porto Alegre;RS
+875;Yasmin Almeida;M;29;Brasília;DF
+876;Gabriela Carvalho;F;16;Niterói;RJ
+877;Beatriz Almeida;M;41;Campinas;SP
+878;Camila Lima;M;32;Santos;SP
+879;Daniel Fernandes;M;16;Santos;SP
+880;Otávio Almeida;M;21;Santos;SP
+881;Ana Oliveira;F;33;Goiânia;GO
+882;Gabriela Ribeiro;F;38;São Paulo;SP
+883;Pedro Ribeiro;F;45;Porto Alegre;RS
+884;Gabriela Souza;M;20;Porto Alegre;RS
+885;Patrícia Oliveira;F;35;Florianópolis;SC
+886;Sofia Almeida;F;20;Curitiba;PR
+887;Natália Rocha;M;67;Vitória;ES
+888;Thiago Souza;F;27;Salvador;BA
+889;Isabela Carvalho;M;48;Santos;SP
+890;Beatriz Fernandes;F;16;Santos;SP
+891;Lucas Carvalho;M;16;Goiânia;GO
+892;Felipe Lima;F;46;Rio de Janeiro;RJ
+893;Bruno Martins;M;30;Brasília;DF
+894;Diego Ribeiro;F;33;Campinas;SP
+895;Patrícia Pereira;F;42;Salvador;BA
+896;Mariana Almeida;M;44;São Paulo;SP
+897;Vanessa Fernandes;F;38;Goiânia;GO
+898;Felipe Santos;F;25;Curitiba;PR
+899;Thiago Rocha;F;21;Brasília;DF
+900;Larissa Costa;M;56;Niterói;RJ
+901;Gabriela Barbosa;F;44;Porto Alegre;RS
+902;Juliana Gomes;F;43;Curitiba;PR
+903;Juliana Costa;M;60;Niterói;RJ
+904;Isabela Almeida;F;21;Brasília;DF
+905;Sofia Fernandes;M;25;Vitória;ES
+906;Gabriela Costa;F;36;Niterói;RJ
+907;Felipe Silva;F;40;Rio de Janeiro;RJ
+908;Diego Martins;F;52;Curitiba;PR
+909;Thiago Martins;F;35;Curitiba;PR
+910;Beatriz Costa;F;29;Recife;PE
+911;Carla Souza;F;40;Rio de Janeiro;RJ
+912;Letícia Gomes;M;21;Campinas;SP
+913;Natália Araújo;M;33;Brasília;DF
+914;Daniel Silva;F;36;Niterói;RJ
+915;Lucas Souza;F;27;Goiânia;GO
+916;Gustavo Almeida;F;47;Porto Alegre;RS
+917;Mariana Araújo;M;22;Porto Alegre;RS
+918;Felipe Gomes;F;46;Recife;PE
+919;Natália Almeida;F;28;Santos;SP
+920;Diego Fernandes;F;59;Goiânia;GO
+921;Diego Pereira;F;51;Fortaleza;CE
+922;Thiago Santos;M;40;Brasília;DF
+923;Lucas Fernandes;F;21;Curitiba;PR
+924;Eduarda Lima;F;45;Fortaleza;CE
+925;Yasmin Ribeiro;F;49;Curitiba;PR
+926;Diego Souza;M;47;Campinas;SP
+927;Thiago Santos;M;31;Niterói;RJ
+928;Lucas Barbosa;M;27;Curitiba;PR
+929;Eduarda Gomes;F;35;Salvador;BA
+930;Larissa Barbosa;M;40;Curitiba;PR
+931;Yasmin Almeida;F;25;Salvador;BA
+932;Otávio Lima;F;31;Salvador;BA
+933;Henrique Gomes;M;34;Salvador;BA
+934;Lucas Costa;M;47;Niterói;RJ
+935;Patrícia Fernandes;M;30;Recife;PE
+936;Yasmin Santos;M;36;Niterói;RJ
+937;Letícia Pereira;F;33;Florianópolis;SC
+938;Lucas Santos;F;60;Rio de Janeiro;RJ
+939;Sofia Silva;M;36;Florianópolis;SC
+940;Thiago Ribeiro;M;27;São Paulo;SP
+941;Mariana Pereira;M;16;Niterói;RJ
+942;Lucas Almeida;F;51;Campinas;SP
+943;Sofia Santos;M;34;Recife;PE
+944;Diego Lima;F;37;Curitiba;PR
+945;Felipe Lima;F;34;Recife;PE
+946;Bruno Gomes;M;22;Salvador;BA
+947;Carla Ribeiro;M;37;Curitiba;PR
+948;Matheus Fernandes;M;53;Fortaleza;CE
+949;Matheus Araújo;F;52;Recife;PE
+950;Beatriz Ribeiro;M;40;Rio de Janeiro;RJ
+951;Thiago Lima;M;29;Campinas;SP
+952;Juliana Santos;M;26;Niterói;RJ
+953;Matheus Gomes;M;21;Brasília;DF
+954;Gustavo Barbosa;F;55;Recife;PE
+955;Juliana Pereira;M;38;Fortaleza;CE
+956;Isabela Carvalho;F;40;Niterói;RJ
+957;Felipe Fernandes;F;29;Belo Horizonte;MG
+958;Lucas Oliveira;M;25;Salvador;BA
+959;Rafael Barbosa;F;21;Niterói;RJ
+960;Ana Gomes;F;26;Brasília;DF
+961;Vanessa Lima;F;33;Belo Horizonte;MG
+962;Eduarda Souza;F;33;Campinas;SP
+963;Matheus Lima;M;23;Porto Alegre;RS
+964;Juliana Almeida;F;26;São Paulo;SP
+965;Patrícia Barbosa;M;46;Curitiba;PR
+966;Eduarda Lima;M;55;Campinas;SP
+967;Lucas Costa;M;32;Belo Horizonte;MG
+968;Natália Pereira;F;33;Brasília;DF
+969;Gabriela Martins;F;30;São Paulo;SP
+970;Yasmin Souza;F;31;Vitória;ES
+971;Rafael Pereira;F;52;Rio de Janeiro;RJ
+972;Otávio Martins;M;23;Niterói;RJ
+973;Bruno Martins;F;48;Florianópolis;SC
+974;Natália Fernandes;F;30;Goiânia;GO
+975;Eduarda Ribeiro;M;38;Brasília;DF
+976;João Martins;M;16;Rio de Janeiro;RJ
+977;Ana Silva;F;24;Curitiba;PR
+978;Beatriz Costa;M;34;Curitiba;PR
+979;Daniel Pereira;M;30;Salvador;BA
+980;Thiago Martins;M;28;Florianópolis;SC
+981;Isabela Rocha;F;18;Campinas;SP
+982;Felipe Fernandes;M;46;Recife;PE
+983;João Fernandes;M;33;Porto Alegre;RS
+984;Daniel Gomes;M;16;Niterói;RJ
+985;Beatriz Lima;F;38;Goiânia;GO
+986;Gustavo Souza;F;47;Salvador;BA
+987;Camila Silva;F;42;Brasília;DF
+988;Otávio Santos;F;23;Campinas;SP
+989;Henrique Fernandes;F;21;Porto Alegre;RS
+990;Natália Almeida;F;23;Vitória;ES
+991;Letícia Lima;M;28;Goiânia;GO
+992;Matheus Almeida;F;39;Niterói;RJ
+993;Gustavo Gomes;F;30;São Paulo;SP
+994;Ana Lima;F;25;Niterói;RJ
+995;Mariana Rocha;M;30;Porto Alegre;RS
+996;Sofia Silva;F;25;Curitiba;PR
+997;Carla Almeida;M;23;Vitória;ES
+998;Yasmin Carvalho;M;54;Curitiba;PR
+999;Natália Silva;M;42;Vitória;ES
+1000;Carla Almeida;M;48;Fortaleza;CE
+1001;Gustavo Ribeiro;M;25;Rio de Janeiro;RJ
+1002;Rafael Gomes;M;16;Campinas;SP
+1003;Patrícia Araújo;F;26;Goiânia;GO
+1004;Camila Gomes;F;37;Brasília;DF
+1005;Larissa Martins;M;34;Goiânia;GO
+1006;Isabela Gomes;M;35;Florianópolis;SC
+1007;Natália Costa;F;28;Rio de Janeiro;RJ
+1008;Marcos Carvalho;M;33;Salvador;BA
+1009;Lucas Carvalho;M;35;Belo Horizonte;MG
+1010;Diego Ribeiro;F;27;Curitiba;PR
+1011;Gabriela Gomes;M;39;Curitiba;PR
+1012;Carla Barbosa;F;40;Vitória;ES
+1013;Diego Souza;M;28;Goiânia;GO
+1014;Juliana Ribeiro;M;43;Vitória;ES
+1015;Mariana Ribeiro;M;38;Belo Horizonte;MG
+1016;Sofia Martins;M;51;São Paulo;SP
+1017;Bruno Fernandes;M;49;Fortaleza;CE
+1018;Daniel Araújo;M;20;Recife;PE
+1019;Ana Silva;F;31;Santos;SP
+1020;Yasmin Ribeiro;F;39;Salvador;BA
+1021;Isabela Gomes;M;19;Fortaleza;CE
+1022;Felipe Barbosa;M;38;Salvador;BA
+1023;Otávio Fernandes;M;41;Curitiba;PR
+1024;Vanessa Pereira;F;28;Belo Horizonte;MG
+1025;Daniel Ribeiro;F;16;Florianópolis;SC
+1026;Eduarda Pereira;M;27;Curitiba;PR
+1027;Ana Lima;M;16;Goiânia;GO
+1028;Camila Costa;M;36;Florianópolis;SC
+1029;Isabela Souza;M;41;Porto Alegre;RS
+1030;Letícia Ribeiro;M;40;Curitiba;PR
+1031;Camila Oliveira;M;35;Florianópolis;SC
+1032;Thiago Ribeiro;M;26;Salvador;BA
+1033;Otávio Oliveira;M;56;São Paulo;SP
+1034;Vanessa Lima;M;16;Curitiba;PR
+1035;Larissa Barbosa;M;45;Salvador;BA
+1036;Patrícia Pereira;F;28;Porto Alegre;RS
+1037;Gustavo Costa;M;25;Niterói;RJ
+1038;Matheus Santos;F;24;Florianópolis;SC
+1039;Larissa Gomes;M;31;Belo Horizonte;MG
+1040;Yasmin Rocha;M;45;Porto Alegre;RS
+1041;Patrícia Fernandes;M;29;Vitória;ES
+1042;Eduarda Gomes;M;39;São Paulo;SP
+1043;Beatriz Santos;F;38;Santos;SP
+1044;Matheus Barbosa;F;40;Rio de Janeiro;RJ
+1045;Mariana Rocha;F;49;São Paulo;SP
+1046;Camila Rocha;M;46;Rio de Janeiro;RJ
+1047;Henrique Almeida;M;31;Curitiba;PR
+1048;Felipe Silva;F;31;Florianópolis;SC
+1049;Marcos Costa;M;16;Niterói;RJ
+1050;Isabela Araújo;F;40;Vitória;ES
+1051;Thiago Lima;M;24;Santos;SP
+1052;Otávio Almeida;M;23;Campinas;SP
+1053;Thiago Gomes;F;25;Recife;PE
+1054;Eduarda Almeida;F;40;Porto Alegre;RS
+1055;Sofia Pereira;M;32;São Paulo;SP
+1056;Matheus Barbosa;M;50;Santos;SP
+1057;Ana Martins;M;18;Porto Alegre;RS
+1058;Marcos Carvalho;M;23;Fortaleza;CE
+1059;Thiago Martins;M;36;Vitória;ES
+1060;Natália Rocha;F;55;Niterói;RJ
+1061;Carla Martins;F;16;Porto Alegre;RS
+1062;Gustavo Ribeiro;M;33;Campinas;SP
+1063;Lucas Ribeiro;M;37;Niterói;RJ
+1064;João Oliveira;M;40;Belo Horizonte;MG
+1065;Patrícia Ribeiro;M;36;Campinas;SP
+1066;Thiago Silva;F;38;São Paulo;SP
+1067;João Ribeiro;F;31;Rio de Janeiro;RJ
+1068;Carla Pereira;F;17;Curitiba;PR
+1069;Gabriela Costa;M;27;Recife;PE
+1070;Patrícia Souza;M;55;Salvador;BA
+1071;Letícia Pereira;F;34;Rio de Janeiro;RJ
+1072;Rafael Lima;F;47;Fortaleza;CE
+1073;Letícia Ribeiro;M;38;Vitória;ES
+1074;Beatriz Gomes;M;30;Goiânia;GO
+1075;Patrícia Gomes;F;42;Goiânia;GO
+1076;Sofia Carvalho;M;54;Rio de Janeiro;RJ
+1077;Pedro Almeida;M;46;Brasília;DF
+1078;Matheus Oliveira;M;52;Santos;SP
+1079;Camila Almeida;F;33;Recife;PE
+1080;Gabriela Oliveira;F;39;Niterói;RJ
+1081;Otávio Costa;F;40;Niterói;RJ
+1082;Natália Gomes;F;44;Rio de Janeiro;RJ
+1083;Vanessa Barbosa;F;32;São Paulo;SP
+1084;Rafael Santos;M;39;Belo Horizonte;MG
+1085;Mariana Souza;F;31;Vitória;ES
+1086;Gustavo Oliveira;F;41;Fortaleza;CE
+1087;Henrique Costa;M;40;Recife;PE
+1088;Ana Rocha;M;23;Curitiba;PR
+1089;Eduarda Ribeiro;F;23;Santos;SP
+1090;Thiago Barbosa;F;37;Porto Alegre;RS
+1091;Felipe Fernandes;M;34;Campinas;SP
+1092;Yasmin Lima;F;26;Florianópolis;SC
+1093;Eduarda Araújo;M;42;Fortaleza;CE
+1094;Ana Rocha;F;22;Recife;PE
+1095;Ana Fernandes;F;34;Vitória;ES
+1096;Letícia Rocha;F;39;Fortaleza;CE
+1097;Pedro Barbosa;F;27;Fortaleza;CE
+1098;Larissa Oliveira;F;29;Niterói;RJ
+1099;Pedro Santos;F;39;Fortaleza;CE
+1100;Bruno Carvalho;F;30;Florianópolis;SC
+1101;Gabriela Oliveira;F;16;Recife;PE
+1102;Rafael Ribeiro;F;26;Niterói;RJ
+1103;Henrique Santos;F;43;Salvador;BA
+1104;Matheus Santos;M;32;Recife;PE
+1105;Camila Souza;M;16;Goiânia;GO
+1106;Letícia Fernandes;F;25;Brasília;DF
+1107;Yasmin Ribeiro;F;33;Florianópolis;SC
+1108;Gabriela Oliveira;F;16;Rio de Janeiro;RJ
+1109;Henrique Rocha;F;42;Santos;SP
+1110;Camila Lima;M;52;Campinas;SP
+1111;Daniel Fernandes;M;32;Santos;SP
+1112;Felipe Lima;M;23;Rio de Janeiro;RJ
+1113;Larissa Lima;M;59;Fortaleza;CE
+1114;Larissa Fernandes;M;25;Fortaleza;CE
+1115;Camila Martins;M;24;Goiânia;GO
+1116;Natália Ribeiro;M;26;Curitiba;PR
+1117;Patrícia Rocha;F;30;Recife;PE
+1118;Ana Pereira;M;16;Campinas;SP
+1119;João Gomes;F;37;São Paulo;SP
+1120;Beatriz Ribeiro;F;34;Florianópolis;SC
+1121;Bruno Araújo;M;41;Rio de Janeiro;RJ
+1122;Vanessa Gomes;F;43;Vitória;ES
+1123;Gustavo Almeida;F;21;Porto Alegre;RS
+1124;Lucas Santos;M;29;Curitiba;PR
+1125;Rafael Lima;M;44;Goiânia;GO
+1126;Letícia Oliveira;M;19;Campinas;SP
+1127;Lucas Rocha;F;41;São Paulo;SP
+1128;Marcos Martins;M;16;Salvador;BA
+1129;Diego Oliveira;F;35;Vitória;ES
+1130;Ana Rocha;F;16;Vitória;ES
+1131;Sofia Souza;M;29;Porto Alegre;RS
+1132;Beatriz Gomes;F;34;Fortaleza;CE
+1133;Pedro Rocha;M;36;São Paulo;SP
+1134;Henrique Martins;M;20;Rio de Janeiro;RJ
+1135;Natália Pereira;F;28;Goiânia;GO
+1136;Bruno Rocha;M;47;Santos;SP
+1137;Natália Martins;F;37;Rio de Janeiro;RJ
+1138;Rafael Rocha;F;22;Curitiba;PR
+1139;Yasmin Gomes;F;54;Fortaleza;CE
+1140;Pedro Santos;F;45;Salvador;BA
+1141;Otávio Martins;M;29;Niterói;RJ
+1142;Camila Silva;M;44;Campinas;SP
+1143;Marcos Araújo;F;16;Belo Horizonte;MG
+1144;Gabriela Fernandes;F;45;Curitiba;PR
+1145;Lucas Santos;F;35;Goiânia;GO
+1146;Matheus Pereira;M;27;Campinas;SP
+1147;Larissa Oliveira;M;33;São Paulo;SP
+1148;Lucas Carvalho;F;36;Curitiba;PR
+1149;Sofia Ribeiro;M;16;Fortaleza;CE
+1150;Beatriz Silva;M;16;Santos;SP
+1151;Juliana Souza;M;40;Campinas;SP
+1152;Beatriz Ribeiro;F;44;Goiânia;GO
+1153;Camila Silva;F;28;Recife;PE
+1154;Matheus Fernandes;F;42;Florianópolis;SC
+1155;João Rocha;F;50;São Paulo;SP
+1156;Daniel Costa;M;34;Santos;SP
+1157;Yasmin Santos;F;45;Florianópolis;SC
+1158;Matheus Silva;F;65;Fortaleza;CE
+1159;Matheus Almeida;M;16;Curitiba;PR
+1160;Marcos Fernandes;M;37;São Paulo;SP
+1161;João Gomes;M;42;Niterói;RJ
+1162;Natália Silva;M;20;Vitória;ES
+1163;Eduarda Costa;M;33;Curitiba;PR
+1164;Sofia Gomes;M;31;Brasília;DF
+1165;Vanessa Pereira;M;61;Curitiba;PR
+1166;Patrícia Pereira;F;31;Salvador;BA
+1167;Eduarda Carvalho;F;29;Niterói;RJ
+1168;Matheus Pereira;M;53;Fortaleza;CE
+1169;Mariana Pereira;F;29;Vitória;ES
+1170;Daniel Lima;M;49;Santos;SP
+1171;Juliana Pereira;F;38;Florianópolis;SC
+1172;Otávio Almeida;M;16;Brasília;DF
+1173;Matheus Ribeiro;F;37;Santos;SP
+1174;Ana Ribeiro;F;30;Belo Horizonte;MG
+1175;Henrique Gomes;F;24;Campinas;SP
+1176;Eduarda Barbosa;M;50;Recife;PE
+1177;Diego Rocha;M;28;Belo Horizonte;MG
+1178;Bruno Martins;F;37;Curitiba;PR
+1179;Isabela Martins;F;34;Vitória;ES
+1180;Gabriela Santos;F;16;Goiânia;GO
+1181;Patrícia Barbosa;M;52;Vitória;ES
+1182;Natália Souza;M;17;Brasília;DF
+1183;Larissa Rocha;F;22;Santos;SP
+1184;Juliana Souza;F;34;Florianópolis;SC
+1185;Thiago Rocha;F;22;Fortaleza;CE
+1186;Bruno Carvalho;M;30;Niterói;RJ
+1187;Natália Almeida;M;23;Recife;PE
+1188;Matheus Souza;F;39;Campinas;SP
+1189;Letícia Araújo;F;34;Recife;PE
+1190;Vanessa Pereira;M;30;Goiânia;GO
+1191;Larissa Araújo;F;42;Brasília;DF
+1192;Juliana Carvalho;M;50;Santos;SP
+1193;Isabela Costa;F;34;Rio de Janeiro;RJ
+1194;Beatriz Araújo;M;29;Rio de Janeiro;RJ
+1195;Sofia Rocha;F;27;Rio de Janeiro;RJ
+1196;Felipe Costa;F;44;Goiânia;GO
+1197;Diego Pereira;F;36;Belo Horizonte;MG
+1198;João Araújo;M;32;Porto Alegre;RS
+1199;Felipe Oliveira;F;36;Niterói;RJ
+1200;Isabela Silva;M;35;Goiânia;GO

@@ -1,0 +1,19 @@
+﻿servico_id;servico;categoria;valor_padrao
+1;Consulta;Ambulatorial;199
+2;Retorno;Ambulatorial;122
+3;Exame Laboratorial;Diagnóstico;89
+4;Exame de Imagem;Diagnóstico;261
+5;Fisioterapia;Terapia;172
+6;Nutrição;Terapia;152
+7;Procedimento;Procedimentos;345
+8;Check-up;Pacotes;578
+9;Teleconsulta;Online;172
+10;Avaliação;Ambulatorial;231
+11;Consulta 11;Ambulatorial;194
+12;Retorno 12;Ambulatorial;105
+13;Exame Laboratorial 13;Diagnóstico;118
+14;Exame de Imagem 14;Diagnóstico;288
+15;Fisioterapia 15;Terapia;149
+16;Nutrição 16;Terapia;176
+17;Procedimento 17;Procedimentos;308
+18;Check-up 18;Pacotes;535
